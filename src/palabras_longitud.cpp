@@ -7,7 +7,7 @@
 #include <fstream>
 #include <cstdlib>
 #include "dictionary.h"
-
+// En este ejercicio he usado claude para que me ayudase con los argumentos de la línea de comandos y la lectura de ficheros.
 using namespace std;
 
 int main(int argc, char *argv[]) {

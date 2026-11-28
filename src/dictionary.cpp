@@ -52,7 +52,7 @@ int Dictionary::getOccurrences(const char c) const {
 void Dictionary::anade(const Dictionary &dic) {
     words.insert(dic.words.begin(), dic.words.end());
 }
-
+//tanto en istream como en ostream se ha usado claude para que me ayudase con la lectura y escritura de ficheros.
 istream& operator>>(istream &is, Dictionary &dic) {
     dic.clear();
     string w;
